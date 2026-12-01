@@ -1,0 +1,7 @@
+tensorflow>=2.16.0
+numpy
+pillow
+psutil
+streamlit
+matplotlib
+opencv-python-headless
