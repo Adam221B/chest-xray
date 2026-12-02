@@ -15,7 +15,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app.py .
 COPY src/ ./src/
-COPY models/model_quant.tflite ./models/model_quant.tflite
+COPY models/ ./models/
 
 EXPOSE 8501
 
